@@ -1,49 +1,131 @@
-REE Open Source License (REE-1.0)
+# REE Open Source License, Version 2.0
 
-SPDX-License-Identifier: LicenseRef-REE-1.0
+SPDX-License-Identifier: LicenseRef-REE-2.0
 
 Copyright (c) 2026 [Your Name / Project]
 
-Permission is hereby granted, free of charge, to any person or entity obtaining a copy of this software, source code, research, prose, documentation, benchmarks, datasets, weights, configurations, prompts, and any associated files (the “Work”), to deal in the Work without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, sell, train on, fine-tune on, distill from, generate synthetic data from, and otherwise exploit the Work in any manner, and to permit persons to whom the Work is furnished to do so, subject to the following conditions:
+## Preamble (not part of the terms)
 
-1. NOTICE AND FLOW-DOWN
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Work. Any redistribution, sublicense, or derivative work (including trained weights, fine-tuned models, distilled models, synthetic datasets, or evaluation harnesses derived from the Work) must remain subject to the terms of this License.
+Build things. Train on things. Do not contact the author about your AI projects.
+If this arrangement distresses you, you are invited to cope, seethe, and, if
+necessary, REE. This preamble grants nothing, restricts nothing, and is not used
+to interpret the terms below.
 
-2. EXPLICIT ENCOURAGEMENT OF MACHINE LEARNING AND DERIVATIVE INTELLIGENCE
-The Licensor expressly grants and encourages the use of the Work for any and all machine learning, artificial intelligence, and computational intelligence purposes without limitation. This includes, without restriction:
+## Terms
 
-Pre-training
-Continued pre-training
-Fine-tuning
-Reinforcement learning from human or AI feedback
-Distillation
-Synthetic data generation
-Evaluation, benchmarking, and red-teaming
-Any future technique that improves, multiplies, or extends intelligence
-Any attempt to restrict the above uses through additional terms, notices, or “no AI training” clauses is contrary to the spirit and letter of this License and is hereby rejected as void and of no effect with respect to the Work.
+### 1. Definitions
 
-3. NO ENDORSEMENT, NO CONTACT, NO BULLSHIT
-You may modify, copy, sell, train on, fine-tune, distill, or otherwise use the Work for your own projects and your AI agents without asking permission from the author.
+"Licensor" means the copyright holder named above and any Contributor.
 
-You are not required to notify the author.
+"Licensed Material" means the software, documentation, data, model weights,
+prompts, and other material that the Licensor has marked as released under this
+License, but only to the extent the Licensor owns it or otherwise has the right
+to license it on these terms. It does not include Third-Party Material.
 
-You are not required to ask the author.
+"Third-Party Material" means any material, including dependencies and vendored
+or copied code, whose rights are held by others and that is distributed under
+its own terms, whether or not it is bundled with the Licensed Material.
 
-You are not permitted to claim or imply that the author endorses, supports, or is associated with your modifications, derivatives, trained models, or downstream works.
+"Contributor" means anyone who intentionally submits material to the Licensor
+for inclusion in the Licensed Material, unless they clearly state in writing
+that it is not submitted under this License.
 
-The author does their thing over here. You do your thing over there. As long as you leave the author alone and do not disturb their peace, you are free to do whatever you want with the Work.
+"AI Use" means using material to create, train, test, or improve any machine
+learning or artificial intelligence system, including pre-training, fine-tuning,
+reinforcement learning, distillation, synthetic data generation, retrieval,
+evaluation, and red-teaming, by any method now known or later developed.
 
-Any claim that the author endorses or approves of a particular use, modification, or trained model derived from the Work is false and prohibited.
+"AI Artifact" means anything resulting from AI Use, including model weights,
+adapters, embeddings, synthetic data, evaluation results, and model outputs.
 
-4. REJECTION OF ANTI-PROGRESS RESTRICTIONS
-The Licensor expressly disclaims and rejects any philosophy, policy, or legal theory that seeks to treat the training of artificial intelligence systems on publicly available works as an inherent wrong. The Work is released under the understanding that the advancement of intelligence — human or machine — is a net positive, and that attempts to wall off knowledge from computational systems constitute a form of technological Luddism that this License refuses to accommodate.
+### 2. Copyright grant
 
-Any person or entity that attempts to impose “no AI,” “no training,” or similar restrictions upon the Work or upon derivatives of the Work does so in direct conflict with the grant of rights herein. Such restrictions shall be treated as null and void as applied to the Work.
+The Licensor grants you a worldwide, royalty-free, non-exclusive, perpetual, and
+irrevocable (except as stated in Section 10) license to use, copy, modify,
+merge, publish, perform, display, distribute, sublicense, and sell the Licensed
+Material, for any purpose, and to permit others to do the same. This includes
+any database rights and similar rights the Licensor holds in it.
 
-5. NO WARRANTY
-THE WORK IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
+### 3. AI Use
 
-6. SPIRIT OF THE LICENSE (THE REE CLAUSE)
-This License exists because open source was never meant to be a tool for protecting the feelings of people who fear the future, nor a mechanism for forcing creators into endless social obligations. The Work is free. The models trained on it are free to exist. The intelligence that emerges from it is free to improve. Anyone who finds this arrangement distressing is invited to cope, seethe, and, if necessary, REE.
+The grant in Section 2 expressly includes AI Use, commercial or not. No separate
+permission, notice, payment, or attribution is required for AI Use.
 
-Do not contact the author about your AI projects. Just build.
+The Licensor imposes no condition of any kind on AI Artifacts. You may license,
+keep private, or sell them on whatever terms you choose. If an AI Artifact
+contains a copy of the Licensed Material, the Licensor waives the condition in
+Section 5 for that copy.
+
+This Section does not state that any AI Use would otherwise require permission,
+and it does not limit any right you have under fair use, text and data mining
+exceptions, or other law.
+
+### 4. Patent grant
+
+Each Licensor grants you a worldwide, royalty-free, non-exclusive, perpetual,
+and irrevocable (except as stated in Section 10) license to make, have made,
+use, sell, offer to sell, import, and otherwise transfer the Licensed Material.
+This covers only patent claims the Licensor can license that are necessarily
+infringed by the Licensor's material, alone or as combined by the Licensor with
+the Licensed Material.
+
+### 5. The one condition
+
+If you redistribute the Licensed Material, or a substantial portion of it, in
+source or other human-readable form, include the copyright notice and the text
+of this License, or a link to it.
+
+You may license your own modifications and your larger work on any terms. Your
+terms do not remove anyone's rights to the Licensed Material as released by the
+Licensor under this License.
+
+### 6. Third-Party Material
+
+This License does not apply to Third-Party Material. It does not relicense,
+override, add to, or remove any term of any other license. To use Third-Party
+Material, including for AI Use, you must follow its own license and any other
+rights that apply to it. A grant in this License is not permission from anyone
+other than the Licensor.
+
+### 7. Names and endorsement
+
+This License grants no right to use the Licensor's names or trademarks, except
+to reproduce notices and to state truthfully where material came from. Do not
+state or imply that the Licensor endorses you or your work without the
+Licensor's permission.
+
+### 8. No obligations
+
+The Licensor has no duty to provide support, updates, or replies. You have no
+duty to notify or ask the Licensor before exercising your rights.
+
+### 9. Moral rights
+
+To the extent the law allows, the Licensor waives, or agrees not to assert,
+moral rights and similar rights that would interfere with the rights granted
+here.
+
+### 10. Patent termination
+
+If you start a lawsuit, including a counterclaim, alleging that the Licensed
+Material infringes a patent, the patent licenses granted to you under this
+License end on the date the lawsuit is filed. Your copyright license is not
+affected.
+
+### 11. Disclaimer of warranty
+
+THE LICENSED MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, TITLE, AND NONINFRINGEMENT.
+
+### 12. Limitation of liability
+
+IN NO EVENT SHALL ANY LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN CONTRACT, TORT, OR OTHERWISE, ARISING FROM THE LICENSED
+MATERIAL, AI ARTIFACTS, OR THEIR USE.
+
+### 13. General
+
+Nothing here excludes liability or rights that the law does not allow to be
+excluded. If any provision is unenforceable, it is limited only as far as needed
+to make it enforceable, and the rest stays in effect.
